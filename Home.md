@@ -5,7 +5,7 @@ Welcome to the official wiki for `@prabhath-tharaka/html-editor` - a React-based
 ## 📚 Documentation Index
 
 ### Getting Started
-- **[01-Getting-Started.md](01-Getting-Started.md)** - Installation, basic usage, and project overview
+- **[01-Getting-Started.md](01-Getting-Started)** - Installation, basic usage, and project overview
 - Quick setup guides and minimal examples
 - Project structure and key features
 
